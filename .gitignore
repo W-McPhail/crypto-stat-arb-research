@@ -6,3 +6,6 @@ __pycache__/
 
 # Course material, not original work
 Samples/
+
+# Price data downloaded by the notebooks
+data/
