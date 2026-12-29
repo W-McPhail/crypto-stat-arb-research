@@ -1,0 +1,8 @@
+.DS_Store
+.ipynb_checkpoints/
+.claude/
+__pycache__/
+.venv/
+
+# Course material, not original work
+Samples/
