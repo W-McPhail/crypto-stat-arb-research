@@ -24,6 +24,6 @@ pip install -r requirements.txt
 jupyter notebook
 ```
 
-Prices come from Yahoo Finance. The main study uses a fixed window (10 June 2024 to 9 June 2026); the baseline notebook uses the two years up to the day you run it.
+Prices come from Yahoo Finance. The main study uses a fixed window (10 June 2024 to 9 June 2026); the baseline notebook uses 22 May 2024 to 21 May 2026.
 
 Research only, not investment advice.
